@@ -2,11 +2,11 @@
 
   <br />
 
-  <h1 align="center">Hi, I'm <a href="https://alizharb.github.io/">AlizHarb</a>.</h1>
+  <h1 align="center">Hi, I'm <a href="https://alizharb.github.io/alizharb/">Ali Harb</a>.</h1>
   <h3 align="center">Full Stack Developer</h3>
 
   <p align="center">
-    <a href="https://alizharb.github.io/">
+    <a href="https://alizharb.github.io/alizharb/">
       <img src="https://img.shields.io/badge/View_Portfolio-7000FF?style=for-the-badge&logo=codesandbox&logoColor=white" alt="View Portfolio" />
     </a>
     <a href="mailto:harbzali@gmail.com">
@@ -17,7 +17,7 @@
   <br />
 </div>
 
-## 🧬 Developer DNA
+## Developer DNA
 
 <div align="center">
   <table>
@@ -27,7 +27,7 @@
         <br />
         <b>Laravel</b>
       </td>
-       <td align="center" width="120">
+      <td align="center" width="120">
         <img src="https://cdn.simpleicons.org/php/777BB4" width="40" />
         <br />
         <b>PHP</b>
@@ -43,11 +43,11 @@
         <b>Filament</b>
       </td>
       <td align="center" width="120">
-        <img src="https://cdn.simpleicons.org/vue.js/4FC08D" width="40" />
+        <img src="https://cdn.simpleicons.org/vuedotjs/4FC08D" width="40" />
         <br />
         <b>Vue.js</b>
       </td>
-       <td align="center" width="120">
+      <td align="center" width="120">
         <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="40" />
         <br />
         <b>Tailwind</b>
@@ -58,17 +58,19 @@
 
 <br />
 
-## 📦 Selected Packages
+## Selected Packages
 
 | Package | Description | Stars |
 | :--- | :--- | :---: |
-| [**filament-activity-logs**](https://github.com/AlizHarb/filament-activity-log) | Track and monitor user activities in Filament panels. | ![Stars](https://img.shields.io/github/stars/alizharb/filament-activity-log?style=social) |
-| [**laravel-modular**](https://github.com/alizharb/laravel-modular) | A powerhouse for scaling Laravel apps with modules. | ![Stars](https://img.shields.io/github/stars/alizharb/laravel-modular?style=social) |
-| [**laravel-themer**](https://github.com/alizharb/laravel-themer) | Dynamic theming support for Laravel & Filament. | ![Stars](https://img.shields.io/github/stars/alizharb/laravel-themer?style=social) |
-| [**laravel-hooks**](https://github.com/alizharb/laravel-hooks) | WordPress-style hooks for extensible Laravel apps. | ![Stars](https://img.shields.io/github/stars/alizharb/laravel-hooks?style=social) |
+| [**forgepulse**](https://github.com/AlizHarb/forgepulse) | A drag-and-drop workflow builder for Laravel with conditional branching and real-time execution tracking. | ![Stars](https://img.shields.io/github/stars/AlizHarb/forgepulse?style=social) |
+| [**filament-activity-log**](https://github.com/AlizHarb/filament-activity-log) | A feature-rich activity logging solution for Filament panels with timeline views, widgets, and revert actions. | ![Stars](https://img.shields.io/github/stars/AlizHarb/filament-activity-log?style=social) |
+| [**laravel-modular**](https://github.com/AlizHarb/laravel-modular) | Modular architecture for Laravel with zero-config autoloading, Artisan overrides, and seamless Vite integration. | ![Stars](https://img.shields.io/github/stars/AlizHarb/laravel-modular?style=social) |
+| [**laravel-hooks**](https://github.com/AlizHarb/laravel-hooks) | A universal extensibility and plugin system for Laravel applications. | ![Stars](https://img.shields.io/github/stars/AlizHarb/laravel-hooks?style=social) |
+| [**laravel-themer**](https://github.com/AlizHarb/laravel-themer) | Theme management for Laravel with Livewire support and modular integration. | ![Stars](https://img.shields.io/github/stars/AlizHarb/laravel-themer?style=social) |
+| [**flare**](https://github.com/AlizHarb/flare) | Toast notifications for Laravel Livewire with real-time support and polished animations. | ![Stars](https://img.shields.io/github/stars/AlizHarb/flare?style=social) |
 
 <br />
 
 <div align="center">
-    <p>Crafted with ❤️ by <a href="https://alizharb.github.io/">AlizHarb</a></p>
+    <p>Crafted with care by <a href="https://alizharb.github.io/alizharb/">Ali Harb</a></p>
 </div>
